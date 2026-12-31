@@ -35,3 +35,23 @@ CCNA Practical Networking Project
 Tool
 
 Cisco Packet Tracer
+
+## Project Screenshots
+
+### Network Topology
+![Network Topology](Screenshots/topology.png)
+
+### Router Configuration
+![Router Configuration](Screenshots/router-config.png)
+
+### VLAN Configuration
+![VLAN Configuration](Screenshots/vlan-config.png)
+
+### Connectivity Test
+![Connectivity Test](Screenshots/connectivity-test.png)
+
+### ACL Security
+![ACL Security](Screenshots/acl-security.png)
+
+### DHCP Verification
+![DHCP Verification](Screenshots/dhcp-verification.png)
